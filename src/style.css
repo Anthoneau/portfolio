@@ -1,0 +1,18 @@
+.grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-template-rows: 1fr 1fr 1fr;
+	gap: 8px 8px;
+	grid-auto-flow: row;
+	justify-items: center;
+	grid-template-areas:
+	". . ."
+	". . ."
+	". . .";
+}
+
+.project {
+	background-color: green;
+	border-radius: 5%;
+	color: white;
+}
